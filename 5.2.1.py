@@ -3,6 +3,7 @@ import matplotlib.pyplot as plt
 import csv
 import pandas as pd
 import pdb
+import os
 
 
 df = pd.read_csv ("data/5.2.1 20261201-0001/5.2.1 20261201-0001_1.csv", sep = ";")
